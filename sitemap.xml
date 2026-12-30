@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.YOUR-DOMAIN.in/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/about.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/booking.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/cars.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/contact.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/destinations.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/tours.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/faq.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/reviews.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/services.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/cars/sedan.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/cars/suv.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/cars/innova-crysta.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/cars/innova-hycross.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/cars/tempo-12.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/cars/tempo-17.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/cars/tempo-26.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/cars/mini-bus-32.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/cars/luxury-bus-52.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.YOUR-DOMAIN.in/cars/volvo-bus-washroom.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>
